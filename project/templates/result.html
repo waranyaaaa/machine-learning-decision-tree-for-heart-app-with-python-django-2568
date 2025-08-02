@@ -1,0 +1,11 @@
+{% extends "main.html"%} {% block content %}
+<div class="container-sm">
+  <br /><br />
+  <h1>พยากรณ์ว่าเป็น: {{result}}</h1>
+  <br />
+
+  <h2>Normal เป็นปกติไม่เป็นโรคหัวใจ</h2>
+  <h2 class="mb-5">HeartDisease เป็นโรคหัวใจ</h2>
+  <a href="{% url 'predictor' %}"><h2>คลิกเพิ่มข้อมูลใหม่</h2></a><br /><br />
+</div>
+{% endblock %}
